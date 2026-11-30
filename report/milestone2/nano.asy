@@ -1,0 +1,17 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal 49 48 -32 -64
+TEXT -21 -47 Left 1 Arduino
+TEXT -12 -29 Left 1 Nano
+TEXT -29 0 Left 0 A1
+TEXT -29 16 Left 0 Vin
+TEXT -29 32 Left 0 GND
+TEXT 46 16 Right 0 D3
+PIN -32 0 NONE 8
+PINATTR SpiceOrder 1
+PIN -32 16 NONE 8
+PINATTR SpiceOrder 2
+PIN -32 32 NONE 8
+PINATTR SpiceOrder 3
+PIN 48 16 NONE 8
+PINATTR SpiceOrder 4

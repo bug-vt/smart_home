@@ -1,0 +1,14 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal 32 24 -32 -25
+ARC Normal 8 -25 57 24 32 24 32 -20
+TEXT -32 -16 Left 1 +
+TEXT -32 0 Left 0 OUT
+TEXT -32 16 Left 1 -
+TEXT -16 -36 Left 1 SR505
+PIN -32 -16 LEFT 8
+PINATTR SpiceOrder 1
+PIN -32 0 LEFT 8
+PINATTR SpiceOrder 2
+PIN -32 16 LEFT 8
+PINATTR SpiceOrder 3
